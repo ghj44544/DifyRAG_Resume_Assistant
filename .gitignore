@@ -1,0 +1,28 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Env
+.env
+backend/.env
+frontend/.env
+.env.local
+.env.*.local
+
+# Upload / vector data
+backend/uploads/
+backend/vector_store/
+
+# Node
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
