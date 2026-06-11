@@ -101,3 +101,14 @@ export interface DifyStatus {
   base_url: string;
   workflows: DifyWorkflowStatus[];
 }
+
+export interface DifyWorkflowTestPayload {
+  workflow_type: string;
+  inputs: Record<string, unknown>;
+  user?: string;
+}
+
+export interface DifyWorkflowTestResult {
+  workflow_type: string;
+  outputs: Record<string, unknown>;
+}

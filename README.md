@@ -1,6 +1,6 @@
 # DifyRAG Resume Assistant
 
-基于 Dify Workflow 与 RAG 的智能简历优化系统。项目包含 FastAPI 后端和 React 前端，支持简历上传、岗位 JD 解析、知识库构建、RAG 检索、Dify 多 Workflow 推理、匹配分析、简历优化和面试题生成。
+基于 Dify Workflow 与 RAG 的智能简历优化系统。项目包含 FastAPI 后端和 Vue 3 前端，支持简历上传、岗位 JD 解析、知识库构建、RAG 检索、Dify 多 Workflow 推理、匹配分析、简历优化和面试题生成。
 
 ## 功能特性
 
@@ -9,13 +9,13 @@
 - RAG 知识库：支持上传/手动新增知识库文本，使用 sentence-transformers 生成向量，ChromaDB 本地持久化检索。
 - 匹配分析：结合简历、JD、RAG 上下文，调用 Dify 完成匹配评分、缺失技能、优化建议、优化版简历和面试问题。
 - Dify 调试：后端提供 `/api/dify/status` 和 `/api/dify/test`，便于直接测试各 Workflow。
-- 前端界面：React + Tailwind CSS + lucide-react，包含工作台、简历、岗位、知识库、匹配分析等页面。
+- 前端界面：Vue 3 + TypeScript + Vite + Element Plus + Tailwind CSS，包含工作台、简历、岗位、知识库、匹配分析等页面。
 
 ## 技术方案
 
 ```mermaid
 flowchart LR
-  U["用户"] --> F["React 前端"]
+  U["用户"] --> F["Vue 3 前端"]
   F --> B["FastAPI 后端"]
   B --> DB["MySQL"]
   B --> VS["ChromaDB 向量库"]
@@ -116,13 +116,15 @@ DifyRAG_Resume_Assistant/
 
 | 依赖 | 版本 |
 | --- | --- |
-| react | ^18.3.1 |
-| react-dom | ^18.3.1 |
-| react-router-dom | ^6.28.0 |
+| vue | ^3.5.13 |
+| vue-router | ^4.5.0 |
+| pinia | ^2.3.0 |
+| element-plus | ^2.9.3 |
+| @element-plus/icons-vue | ^2.3.1 |
 | axios | ^1.7.9 |
-| lucide-react | ^0.468.0 |
 | vite | ^5.4.11 |
 | typescript | ^5.6.3 |
+| vue-tsc | ^2.2.0 |
 | tailwindcss | ^3.4.17 |
 | postcss | ^8.4.49 |
 | autoprefixer | ^10.4.20 |
@@ -320,7 +322,6 @@ backend/requirements.txt
 backend/README.md
 frontend/src/
 frontend/package.json
-frontend/package-lock.json
 frontend/*.config.*
 .gitignore
 README.md

@@ -1,6 +1,6 @@
 # DifyRAG Resume Assistant Frontend
 
-基于 React + TypeScript + Vite 的前端项目，对接默认后端 `http://127.0.0.1:8000`。
+基于 Vue 3 + TypeScript + Vite + Element Plus 的前端项目，对接默认后端 `http://127.0.0.1:8000`。
 
 ## 启动
 
@@ -8,6 +8,8 @@
 npm install
 npm run dev
 ```
+
+如果刚从 React 版本切换到 Vue 版本，请先重新执行 `npm install`，生成新的 `package-lock.json`。
 
 ## 建议测试顺序
 
